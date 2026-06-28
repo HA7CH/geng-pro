@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Run artifacts (results live in ~/.geng/ by default)
+results/
+*.tmp
+*.json.tmp
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code local state
+.claude/

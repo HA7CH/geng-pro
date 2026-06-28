@@ -1,0 +1,7 @@
+# 核心 (多数机器已自带)
+numpy>=1.21
+openpyxl>=3.0
+# 可选增强 (扩展检测项 T08-T18)
+# scipy>=1.7
+# scrutiny  # GRIM/GRIMMER/SPRITE (R) 或 scrutipy (Python)
+# benford_py
